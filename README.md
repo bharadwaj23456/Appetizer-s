@@ -1,35 +1,57 @@
-# Appetizers – Restaurant Application
+# Appetizers — Restaurant Menu Application
 
-An iOS restaurant application built with Swift.
-
-## Overview
-
-This project demonstrates a restaurant-oriented application experience, including appetizer data models and the supporting application structure.
-
-The original project description indicates that the application was developed with the exception of payment gateway integration.
+An iOS restaurant-menu application focused on browsing appetizers, viewing item details, and exploring a simple order and account experience.
 
 ## Features
 
-- Restaurant-oriented application experience.
-- Appetizer data modelling.
-- Structured menu data.
-- Mock data for development and demonstration.
+- Browse appetizer items.
+- View item details.
+- Display menu data using dedicated model types.
+- Manage an order using the order-related screens and models.
+- Present account-related UI.
+- Load and display remote images with reusable image and loading components.
 
-## Technical Highlights
+## Built With
 
 - Swift
-- iOS application development
-- Decodable data models
-- Structured model organisation
+- SwiftUI
+- Codable / Decodable data models
+- View-model based screen organisation
+- URLSession networking
+- Reusable UI components
 
-## Current Limitations
+## Project Structure
 
-Payment gateway integration is not included.
+```text
+Appetizers/
+├── Model/          # Appetizer, order and user models
+├── Screens/        # Appetizer list, detail, order and account screens
+├── Utilities/      # Networking, errors and extensions
+└── Views/          # Buttons, image, cell and loading components
+```
 
-## Project
+## Run Locally
 
-[View source code](https://github.com/bharadwaj23456/Appetizer-s)
+1. Clone this repository.
+2. Open the Xcode project inside the `Appetizers` directory.
+3. Select the app scheme and an available iOS simulator.
+4. Build and run.
 
-## About
+## Scope
 
-A project demonstrating iOS application development and structured data modelling.
+This repository demonstrates the menu, item-detail, order and account UI flows. A payment gateway is not included.
+
+## Engineering Follow-ups
+
+- Add unit tests for model decoding and order calculations.
+- Add explicit network error and empty-state coverage.
+- Review image-loading cancellation and caching behaviour.
+- Keep any service credentials outside source control.
+
+## Screenshots
+
+Screenshots are not included yet. Add captures from a real simulator run here when available.
+
+## Repository
+
+[Browse the source code](https://github.com/bharadwaj23456/Appetizer-s)
